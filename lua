@@ -1,18 +1,4 @@
---[[
-    Octohook
-    -> Made by @finobe 
-    -> Kind of got bored idk what to do with life
-    -> Reason for leak: 
-    User was offered free features when the library was finished as compensation for the wait
-    Then proceeded to ask for more and started harassing other customers and me over petty shit. 
-    Yes this user said the library is TRASH somehow.. sob
 
-    Anyways bringing u this pretty sexy library I spent like a week on it maybe less. 
-    Esp preview took me a couple hours to make but holy the amount of bug fixing is insane
-
-    LIBRARY MAY HAVE MISSING OPTIMISATION THAT IS REQUIRED FOR 0 FPS LOSS WHEN DRAGGING / CLOSING THE MENU. 
-    ^^ Dont have to be worried about this its pretty darn optimised for the amount of elements I store 
-]]
 
 -- Variables 
     local InputService, HttpService, GuiService, RunService, Stats, CoreGui, TweenService, SoundService, Workspace, Players, Lighting = game:GetService("UserInputService"), game:GetService("HttpService"), game:GetService("GuiService"), game:GetService("RunService"), game:GetService("Stats"), game:GetService("CoreGui"), game:GetService("TweenService"), game:GetService("SoundService"), game:GetService("Workspace"), game:GetService("Players"), game:GetService("Lighting")
@@ -25,7 +11,7 @@
 
 -- Library init
     getgenv().Library = {
-        Directory = "octo",
+        Directory = "trancesense",
         Folders = {
             "/fonts",
             "/configs",
@@ -45,16 +31,16 @@
 
     local themes = {
     preset = {
-        inline = rgb(35, 35, 40),          -- Dark slate/metallic gray for inner borders
-        outline = rgb(10, 10, 12),         -- Near-black for crisp outer borders
-        accent = rgb(195, 35, 45),         -- Signature Fatality crimson/bright red
-        background = rgb(18, 18, 22),      -- Clean, deep dark background             
-        misc_1 = rgb(25, 25, 30),          -- Slightly lighter background for panels/headers
-        text_color = rgb(255, 255, 255),   -- Crisp white for high readability
-        unselected = rgb(120, 120, 125),   -- Muted gray for inactive tabs/toggles
-        tooltip = rgb(28, 28, 32),         -- Dark tooltip background
-        misc_2 = rgb(15, 15, 18),          -- Extra deep dark tone for contrast elements
-        font = "Verdana",                  -- Swapped to Verdana/SegoeUI for that sharp look
+        inline = rgb(35, 35, 40),          
+        outline = rgb(10, 10, 12),         
+        accent = rgb(193, 154, 164),         
+        background = rgb(18, 18, 22),               
+        misc_1 = rgb(25, 25, 30),          
+        text_color = rgb(255, 255, 255),   
+        unselected = rgb(120, 120, 125),   
+        tooltip = rgb(28, 28, 32),        
+        misc_2 = rgb(15, 15, 18),          
+        font = "Verdana",                 
         textsize = 12
     },
     utility = {},
